@@ -1,0 +1,97 @@
+.content {
+    color: rgb(23, 23, 139);
+}
+
+.texton {
+    text-align: center;
+    color: rgb(23, 23, 139);
+
+}
+.navtitle{
+    margin-left: 2%;
+}
+.paraon {
+    text-align: center;
+
+}
+
+.build {
+    text-align: center;
+
+}
+
+.secsec {
+    background-color: antiquewhite;
+}
+
+.card-hover {
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    cursor: pointer;
+}
+
+.card-hover:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+.image-hover {
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+
+}
+
+.image-hover:hover {
+    transform: scale(1.05);
+
+}
+
+.fourpt {
+    text-align: center;
+    color: rgb(23, 23, 139);
+}
+.fourkey{
+        text-align: center;
+        background-color: #f0f6fe;
+        margin-top: 5%;
+        padding-top: 5%;
+
+}
+.textfive{
+        color: rgb(23, 23, 139);
+text-align: left;
+padding-top: 5%;
+}
+.textsix{
+            color: rgb(23, 23, 139);
+text-align: right;
+padding-top: 5%;
+
+}
+.textseaven{
+        color: rgb(23, 23, 139);
+text-align: left;
+padding-top: 5%;
+
+}
+.five-hover:hover{
+        transform: scale(1.05);
+            transition: transform 0.4s ease, box-shadow 0.4s ease;
+
+
+}
+.texteight{
+            color: rgb(23, 23, 139);
+text-align: right;
+padding-top: 5%;
+}
+.ninesec{
+                color: rgb(23, 23, 139);
+        text-align: center;
+}
+.registbut{
+    padding: 1%;
+    background-color:#1967d2 ;
+    border-radius: 30px;
+}
+.tensec{
+    background-color:#293460 ;
+}
